@@ -9,7 +9,7 @@ const BACKGROUND_IMAGE = "https://images.unsplash.com/photo-1531415074968-036ba1
 
 // Updated Logo: Direct link to Mithali Raj image
 // Using "no-referrer" policy to prevent hotlink blocking
-const LOGO_URL = "https://upload.wikimedia.org/wikipedia/commons/c/cb/Mithali_Raj.jpg"; 
+const LOGO_URL = "https://content.api.news/v3/images/bin/38f063c35f84e7143bb3b9e273299c98"; 
 
 const App: React.FC = () => {
   return (
